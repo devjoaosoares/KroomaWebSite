@@ -1,0 +1,67 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* Estilo da Navbar */
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 1rem 5%;
+    color: white;
+    padding: 10px 20px;
+    border-bottom: 2px solid #0D71B9;
+}
+
+.logo {
+    cursor: pointer;
+    margin-right: auto;
+}
+
+.LogoKrooma {
+    width: 200px;
+    height: auto;;
+}
+/* Lista de links */
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links li {
+    margin: 0 15px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #0D71B9;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+/* Efeito Hover */
+.nav-links a:hover {
+    color: #3498db;
+}
+
+/* Botão de ação */
+.btn-action {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn-action:hover {
+    background-color: #2980b9;
+}
